@@ -18,5 +18,8 @@
   "slideFailed": "无法显示此幻灯片",
   "slides.other": "{{count}} 张幻灯片",
   "speakerNotes": "演讲者备注",
-  "view.binary": "二进制文件 · {{size}}"
+  "view.binary": "二进制文件 · {{size}}",
+  "pages.one": "{{count}} 页",
+  "sheets.one": "{{count}} 个工作表",
+  "slides.one": "{{count}} 张幻灯片"
 }

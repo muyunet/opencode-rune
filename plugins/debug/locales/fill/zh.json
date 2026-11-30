@@ -1,0 +1,16 @@
+{
+   "console.errors.other" : "{{count}} 个错误",
+   "console.tip" : "插件控制台：每个插件的输出和错误，以及在插件中运行 Luau 的命令栏",
+   "console.costs" : "{{plugin}} · {{kb}} KB · 每次渲染 {{us}} µs · {{hits}} 次缓存命中",
+   "console.label" : "控制台",
+   "console.lines.other" : "{{count}} 行",
+   "console.summary" : "{{lines}}，{{errors}}",
+   "console.clear" : "清除",
+   "console.stopped" : "{{plugin}} · 未运行",
+   "console.lines.one" : "{{count}} 行",
+   "console.title" : "插件控制台",
+   "console.target.tip" : "命令栏运行所在的插件。点击切换到下一个。",
+   "console.target" : "在 {{plugin}} 中运行",
+   "console.placeholder" : "Luau：表达式或代码块，按 Enter 运行",
+   "console.errors.one" : "{{count}} 个错误"
+}
