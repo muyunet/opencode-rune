@@ -4,5 +4,11 @@
   "pause": "暂停",
   "paused": "目标已暂停",
   "resume": "继续",
-  "title": "目标"
+  "title": "目标",
+  "active": "正在跟进目标",
+  "dismiss": "忽略",
+  "reached": "目标已达成",
+  "statusActive": "进行中",
+  "statusFinished": "已完成",
+  "statusPaused": "已暂停"
 }
